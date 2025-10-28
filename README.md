@@ -168,8 +168,6 @@ Evaluated on all 15 categories of MVTec AD dataset using:
 | zipper | 98.01% | 98.33% | 99.16% | 98.74% | 99.89% | 99.97% |
 | **Average** | **87.62%** | **97.02%** | **86.11%** | **88.40%** | **97.44%** | **98.66%** |
 
-**Note**: The "screw" category shows lower performance, which is consistent with known challenges in detecting subtle defects in this category.
-
 ### Output Files
 
 Checkpoints are saved in `checkpoints/<category>/`:
@@ -216,3 +214,4 @@ This project builds upon the following works:
 This project is licensed under the **Apache-2.0 License**, following the original AnomalyDINO repository.
 
 **Note**: The MVTec AD dataset is licensed under CC BY-NC-SA 4.0 and is intended for research purposes only.
+
